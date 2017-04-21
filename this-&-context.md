@@ -1,5 +1,3 @@
-## this & context
-
 ## 1. Function form
 
 In function form 'this' point at the global object (window in browser) even if function is inside other function.
