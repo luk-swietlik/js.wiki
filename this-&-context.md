@@ -1,4 +1,4 @@
-# this & context
+## this & context
 
 ## 1. Function form
 
@@ -63,7 +63,7 @@ Notice:
 
     obj = {
         bar: function() {
-            return this;
+            console.log(this);
         }
     };
     obj.bar(); // 'this' point at the 'obj'
@@ -101,7 +101,7 @@ Function defined inside constructor doesn't inherit 'this' from it, but point at
 
     Outside = function() {
         return function inside() {
-            return this;
+            console.log(this);
         };
     };
     fn = new Outside();
