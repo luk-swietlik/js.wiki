@@ -74,10 +74,11 @@ Notice:
 
 ## 3. Constructor form
 
-- call function with 'new' operator
-- it create new object which 'this' indicates
-- if this function doesn't have defined 'return' it returned 'this' by default (not 'undefined')
-- in 'return' we can only put object-type element, becouse other types interpreter will ignore and return 'this' // TODO: examples
+Call function with 'new' operator.
+It create new object which 'this' indicates.
+If this function doesn't have defined 'return' it returned 'this' by default (not 'undefined').
+In 'return' we can only put object-type element, becouse other types interpreter will ignore and return 'this'. 
+// TODO: examples  
 
     var Car,
         newCar;
